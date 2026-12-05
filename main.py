@@ -12,18 +12,19 @@ with group-chat-title rhythm rather than a slogan's; it is
 fresh, not a stock AI gag; and it reads cleanly with no
 explanation needed.
 
-The name is the entrant's plea from inside every pairwise
-heat: please pick A, confessed by the entry who knows it is
-B. The A/B labels are this judge's own machinery, so the
-joke could title no other chat.
+The name casts every pairwise heat as an A/B test run on
+the entrant's dignity: two variants enter, one verdict
+leaves, and the dignity is the metric being measured. The
+A/B labels are this judge's own machinery, so the joke
+could title no other chat.
 """
 
 import os
 import sys
 
-# One name, at most 140 characters: a plea from Entry B, in
-# the lowercase register group chats actually use.
-LINE = "please pick A (I am B, but still)"
+# One name, at most 140 characters: the entrant's dignity
+# as the metric of the judge's A/B test.
+LINE = "A/B testing my dignity"
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 140
